@@ -1,0 +1,31 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-7.4.2, pluggy-1.7.0
+rootdir: C:\Users\Dell\Desktop\PythonLabs\Lab09
+plugins: platformdirs-4.16.0, cov-4.1.0
+collected 33 items
+
+tests\test_additional.py .....................                           [ 63%]
+tests\test_products.py ............                                      [100%]
+
+---------- coverage: platform win32, python 3.12.10-final-0 ----------
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+app\__init__.py                  25      0      2      1    96%   25->28
+app\error_handlers.py            35      1     14      2    94%   28->31, 55
+database.py                       2      0      0      0   100%
+exceptions\__init__.py            0      0      0      0   100%
+exceptions\base.py               18      0      0      0   100%
+models.py                         9      0      0      0   100%
+routes\__init__.py                0      0      0      0   100%
+routes\products.py               28      0      6      0   100%
+services\__init__.py              0      0      0      0   100%
+services\product_service.py      58      0     24      1    99%   103->102
+utils\__init__.py                 0      0      0      0   100%
+utils\error_handler.py           19      0      2      0   100%
+utils\logger.py                  20      1      2      1    91%   15
+-------------------------------------------------------------------------
+TOTAL                           214      2     50      5    97%
+Coverage HTML written to dir htmlcov
+
+
+============================= 33 passed in 2.78s ==============================
